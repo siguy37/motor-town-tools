@@ -86,7 +86,7 @@ h1,h2,h3{margin:0;font-weight:850;font-stretch:112%;line-height:1.05;letter-spac
   <main class="wrap" id="body"></main>
 </div>
 <script>
-const ENC={"iter": 1000000, "salt": "ss1vO3D3711ae5qXrZPxxA==", "k": [{"iv": "1P7jSWL+HQV4/3W+", "ct": "TZHnDP+h2wATlFiAK0bRg08dXDM4LKfQxkLpiDJRdI39PaCcFQ=="}, {"iv": "ulLEYh1ZSrngeIb/", "ct": "VJyRLpXkgNOWl+uePaWmuqVSy6N2Hbl9LD/WqnW1XsbI8ZPbaBVYKZvHzTOanq+nCQR3YQ1M0o5QrQBDr/Ecb8NKSGdViZ/ANg=="}, {"iv": "mrXTV3XfazpARTPR", "ct": "lAux0aKA7trihULVTpuamWVs2KKvKqLs9zdh6LRgequlYYKj264ojSj45mmcWvvEf1gRxPlHsUadmp4fsCLa8kmNr6+0Gm/tRQwpRg=="}]};
+const ENC={"iter": 1000000, "salt": "e0Xo8X8IM1SuBIxF/AEwWA==", "k": [{"iv": "1orqYnQsg+k/dBAe", "ct": "f1Q9pZsoClrLPHUPuzML2jXHsIvhIDqsAj9nCsf4Er2NMxRyYg=="}, {"iv": "GAvYA+LEkeaTBSDg", "ct": "WXoKgoWHaFt2T8bAzGUKRIdYiPPKmEJT6UDSUB6KmotO+L/N3ZrkvgM0FL6LxrufAusEKtM07S2E5vVWp4aWOqiFCsoiWesgVQ=="}, {"iv": "HkLYXUO+xrpjba4v", "ct": "vjwiF2sliQtYCz/ehORVTlzy4/iR4pFk7Kc8BW9lGzBXEo+mOKHmW4Qc0ASO75YmdGqfz1TMeh5F3oDxsCvHt3dpNjquVQ/KrzAlmw=="}]};
 const $=i=>document.getElementById(i);
 const wrapS=s=>({get(k){try{return s().getItem(k)}catch(e){return null}},set(k,v){try{s().setItem(k,v)}catch(e){}},del(k){try{s().removeItem(k)}catch(e){}}});
 const ls=wrapS(()=>localStorage),ss=wrapS(()=>sessionStorage);
@@ -115,12 +115,12 @@ rk:[["big","blue","sun",L("Opening checklist","Lista de apertura"),L("Do it befo
  ["big","dark","moon",L("Closing checklist","Lista de cierre"),L("Finish it before you clock out","Termínala antes de marcar salida"),s=>"revel-recipes/checklists/?list=close"+(s?"&s="+s:"")],
  ["w6","lime","box",L("Inventory","Inventario"),L("Count, order, check in deliveries","Cuenta, pide y recibe entregas"),"revel-inventory/"],
  ["w6","pink","book",L("Recipes","Recetas"),L("Scale any batch, step by step","Ajusta cualquier cantidad, paso a paso"),"revel-recipes/"]],
-mt:[["big","gold","sun",L("Opening checklist","Lista de apertura"),L("Do it before the doors open","Hazla antes de abrir"),"https://siguy37.github.io/motor-town-recipes/checklists/?list=open&s=motortown"],
- ["big","dark","moon",L("Closing checklist","Lista de cierre"),L("Finish it before you clock out","Termínala antes de marcar salida"),"https://siguy37.github.io/motor-town-recipes/checklists/?list=close&s=motortown"],
- ["w6","red","box",L("Inventory","Inventario"),L("Count, order, check in deliveries","Cuenta, pide y recibe entregas"),"https://siguy37.github.io/motor-town-inventory/"],
- ["w6","cream","book",L("Recipes","Recetas"),L("Scale any batch, step by step","Ajusta cualquier cantidad, paso a paso"),"https://siguy37.github.io/motor-town-recipes/"],
- ["w6","red","can",L("Drink count","Conteo de bebidas"),L("Every Tuesday, in English","Cada martes, en inglés"),"https://siguy37.github.io/motor-town-drink-count/"],
- ["w6","cream","truck",L("Receive drinks","Recibir bebidas"),L("Check in a drink delivery","Registra una entrega de bebidas"),"https://siguy37.github.io/motor-town-drink-count/#receive"]]};
+mt:[["big","gold","sun",L("Opening checklist","Lista de apertura"),L("Do it before the doors open","Hazla antes de abrir"),"https://recipes.motortownpizza.com/checklists/?list=open&s=motortown"],
+ ["big","dark","moon",L("Closing checklist","Lista de cierre"),L("Finish it before you clock out","Termínala antes de marcar salida"),"https://recipes.motortownpizza.com/checklists/?list=close&s=motortown"],
+ ["w6","red","box",L("Inventory","Inventario"),L("Count, order, check in deliveries","Cuenta, pide y recibe entregas"),"https://inventory.motortownpizza.com/"],
+ ["w6","cream","book",L("Recipes","Recetas"),L("Scale any batch, step by step","Ajusta cualquier cantidad, paso a paso"),"https://recipes.motortownpizza.com/"],
+ ["w6","red","can",L("Drink count","Conteo de bebidas"),L("Every Tuesday, in English","Cada martes, en inglés"),"https://drinks.motortownpizza.com/"],
+ ["w6","cream","truck",L("Receive drinks","Recibir bebidas"),L("Check in a drink delivery","Registra una entrega de bebidas"),"https://drinks.motortownpizza.com/#receive"]]};
 const DARKBG=["pink","red","dark"];
 
 /* The tools live on the same site, so the PIN saved here signs them in too. */
