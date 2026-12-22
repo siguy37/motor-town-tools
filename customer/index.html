@@ -26,7 +26,7 @@ h1,h2,h3,p{margin:0}.in{max-width:1180px;margin:0 auto;padding-inline:max(18px,e
 .go{display:inline-block;margin-top:16px;background:#231f20;color:#fff;font-weight:750;padding:12px 20px}
 .c:hover .go{background:#d1006f}
 .cat{background:#c1c836}.cat .pic{background:#fffdf4;padding:clamp(14px,3vw,30px)}.cat .pic img{object-fit:contain}
-.team{background:#d1006f;color:#fff}.team .pic,.mac .pic{aspect-ratio:3/2}.team .go{background:#fff;color:#231f20}.team:hover .go{background:#231f20;color:#fff}
+.team{background:#d1006f;color:#fff}.team .pic,.mac .pic,.ord .pic,.alg .pic{aspect-ratio:3/2}.rk .ord{background:#53bdd7}.rk .alg{background:#f4943e}.rk .alg:hover .go{background:#fff;color:#231f20}.team .go{background:#fff;color:#231f20}.team:hover .go{background:#231f20;color:#fff}
 .mac{background:#e4f4f8}
 .more{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:24px;font-weight:700}.more a{text-underline-offset:4px;text-decoration-thickness:2px;padding:9px 0}.more a:hover{text-decoration-thickness:4px}
 @media(min-width:800px){.g{grid-template-columns:1fr 1fr}.cat{grid-column:1/-1;flex-direction:row}.cat .pic{flex:1.35;display:grid;place-items:center}.cat .tx{align-self:center;padding:30px 34px}}
@@ -38,6 +38,7 @@ h1,h2,h3,p{margin:0}.in{max-width:1180px;margin:0 auto;padding-inline:max(18px,e
 .mt .c h3{font:400 clamp(23px,3.4vw,34px)/1.08 "Archivo Black",system-ui,sans-serif}.mt .c p{font-weight:600}.mt .go{background:#141414}.mt .c:hover .go{background:#fff;color:#141414}
 .mt :focus-visible{outline-color:#fff}
 @media(min-width:800px){.mt .c{flex-direction:row}.mt .c .pic{flex:1.5}.mt .c .tx{align-self:center;padding:30px 34px}}
+.mt .two{display:grid;gap:12px;margin-top:12px}.mt .two .c{margin:0;flex-direction:column;color:#141414}.mt .two .ord{background:#fffdf4}.mt .two .alg{background:#f2b632}.mt .two .pic{padding:0;flex:none;display:block}.mt .two .pic img{height:100%;object-fit:cover}.mt .two .tx{align-self:stretch;padding:20px 20px 24px}.mt .two .go{color:#fff}.mt .two .c:hover .go{background:#e01f26;color:#fff}@media(min-width:800px){.mt .two{grid-template-columns:1fr 1fr}}
 footer{padding-block:26px 40px;font-size:15px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{background:#141414;color:#fff}.hero .mt-l{width:max-content;font-size:clamp(24px,4vw,40px);text-align:center;margin-bottom:30px}.hero h1{font:400 clamp(36px,7.6vw,80px)/1 "Archivo Black",system-ui,sans-serif;text-transform:uppercase}.hero p{font-family:Archivo,system-ui,sans-serif}.mt .in.sec{padding-top:clamp(14px,3vw,34px)}.mt .c{margin-top:0}footer{font-family:Archivo,system-ui,sans-serif}:focus-visible{outline-color:#fff}</style></head><body>
@@ -45,6 +46,8 @@ body{background:#141414;color:#fff}.hero .mt-l{width:max-content;font-size:clamp
 <main>
 <section class="mt" id="motor-town"><div class="in sec">
 <a class="c" href="https://buffet.motortownpizza.com/"><div class="pic"><img src="img/motor-town-buffet.jpg" alt="A drawn buffet table with New York and Detroit pizzas on it" loading="lazy"></div><div class="tx"><h3>Build your catering buffet</h3><p>Tell us how many guests, pick your pizzas and sides, and send it over. You’ll see an estimate as you go.</p><span class="go">Build a pizza buffet</span></div></a>
-<div class="more"><a href="Motor-Town-Pizza-Nutrition-Guide.pdf">Nutrition and allergen guide (PDF)</a><a href="https://motortownpizza.com/order">Order online</a></div></div></section>
+<div class="two"><a class="c ord" href="https://motortownpizza.com/order"><div class="pic"><img src="img/mt-order.jpg" alt="A large pepperoni pizza in its box" width="1200" height="800" loading="lazy"></div><div class="tx"><h3>Order online</h3><p>Pizzas, sandwiches, salads and sides.</p><span class="go">Order from Motor Town</span></div></a>
+<a class="c alg" href="Motor-Town-Pizza-Nutrition-Guide.pdf"><div class="pic"><img src="img/mt-allergy.jpg" alt="Pages from the Motor Town Pizza nutrition and allergen guide" width="1200" height="800" loading="lazy"></div><div class="tx"><h3>Check allergens and nutrition</h3><p>See the allergens, ingredients and calories for what’s on our menu.</p><span class="go">Open the guide (PDF)</span></div></a>
+</div></div></section>
 </main><footer class="in">Allergies? Tell us when you order. The nutrition guides are estimates, and our kitchens handle common allergens.</footer>
 </body></html>
