@@ -110,6 +110,7 @@ calc:'<path d="M14 8h36v48H14zM22 16h20v9H22zM23 35h2M31 35h2M39 35h2M23 45h2M31
 pack:'<path d="M12 20h40l-4 36H16zM9 11h46v9H9zM22 32h20v12H22z"/>',
 plan:'<path d="M8 10h48v44H8zM8 32h20M36 32h20M32 10v14M32 40v14"/>',
 wrench:'<path d="M40 10a14 14 0 0 0-13 19L9 47a6 6 0 0 0 8 8l18-18a14 14 0 0 0 19-15l-8 8-9-2-2-9 8-8a14 14 0 0 0-3-1z"/>',
+scan:'<path d="M8 20V10h10M46 10h10v10M56 44v10H46M18 54H8V44M20 16h17l7 7v25H20zM37 16v7h7M26 31h12M26 39h12"/>',
 team:'<path d="M24 20a8 8 0 1 0 .1 0M8 54c0-11 7-17 16-17s16 6 16 17M43 16a7 7 0 1 1-2 14M46 38c6 1 10 7 10 16"/>'};
 const B="",BR="mt",MODE="team";
 const L=(en,es)=>({en,es});
@@ -130,7 +131,8 @@ mt:[["big","gold","sun",L("Opening checklist","Lista de apertura"),L("Do it befo
  ["w6","red","plan",L("Floor plan and stations","Plano y estaciones"),L("Where everything goes at each station","Dónde va cada cosa en cada estación"),"stations/"],
  ["w6","red","can",L("Drink count","Conteo de bebidas"),L("Every Tuesday, in English","Cada martes, en inglés"),"https://drinks.motortownpizza.com/"],
  ["w6","cream","truck",L("Receive drinks","Recibir bebidas"),L("Check in a drink delivery","Registra una entrega de bebidas"),"https://drinks.motortownpizza.com/#receive"],
- ["w6 w12","gold","wrench",L("Maintenance","Mantenimiento"),L("Report something broken, log the quarterly cleaning","Reporta algo descompuesto, registra la limpieza trimestral"),"maintenance/"]]};
+ ["w6","gold","wrench",L("Maintenance","Mantenimiento"),L("Report something broken, log the quarterly cleaning","Reporta algo descompuesto, registra la limpieza trimestral"),"maintenance/"],
+ ["w6","red","scan",L("Scan a document","Escanear un documento"),L("Invoices, receipts, inspections. It files itself in Google Drive","Facturas, recibos, inspecciones. Se archiva solo en Google Drive"),"scan/"]]};
 const DARKBG=["pink","red","dark"];
 
 /* The tools live on the same site, so the PIN saved here signs them in too. */
