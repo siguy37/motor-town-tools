@@ -46,6 +46,11 @@ body{background:#141414;color:#fff}.hero .mt-l{width:max-content;font-size:clamp
 .menus .g{display:grid;gap:12px;margin-top:22px}.menus .c .pic{aspect-ratio:4/3;background:#ececec;padding:14px;display:block;flex:none}.menus .c .pic img{width:100%;height:100%;object-fit:contain}
 @media(min-width:800px){.menus .g{grid-template-columns:repeat(3,1fr)}}
 .mt.menus .c{margin:0;flex-direction:column}.mt.menus .c .tx{align-self:stretch;padding:20px 20px 24px}.mt.menus .ord{background:#fffdf4;color:#141414}.mt.menus .alg{background:#f2b632;color:#141414}.mt.menus .go{color:#fff}.mt.menus .c:hover .go{color:#141414}
+/* Ask us a question */
+.ask{display:grid;gap:18px;padding:24px 20px 26px;margin-top:12px}.ask p{margin-top:8px;max-width:56ch}.ask .bt{display:grid;gap:10px;align-content:center}
+.ask .bt a{display:block;text-align:center;text-decoration:none;font-weight:750;padding:14px 22px}
+@media(min-width:800px){.ask{grid-template-columns:1fr minmax(260px,auto);gap:34px;padding:30px 34px}}
+.mt .ask{background:#fff;color:#141414}.ask h3{font:400 clamp(23px,3.4vw,34px)/1.08 "Archivo Black",system-ui,sans-serif}.ask p{font-weight:600}.ask .t{background:#e01f26;color:#fff}.ask .k{background:#141414;color:#fff}.ask .t:hover{background:#141414}.ask .k:hover{background:#e01f26}.mt .ask :focus-visible{outline-color:#141414}
 </style></head><body>
 <header class="hero in"><div class="mt-l">Motor Town<span>PIZZA</span></div><h1>Plan your pizza party</h1><p>Build a buffet for your crowd, or check what’s in your food.</p></header>
 <main>
@@ -53,7 +58,9 @@ body{background:#141414;color:#fff}.hero .mt-l{width:max-content;font-size:clamp
 <a class="c" href="https://buffet.motortownpizza.com/"><div class="pic"><img src="img/motor-town-buffet.jpg" alt="A drawn buffet table with New York and Detroit pizzas on it" loading="lazy"></div><div class="tx"><h3>Build your catering buffet</h3><p>Tell us how many guests, pick your pizzas and sides, and send it over. You’ll see an estimate as you go.</p><span class="go">Build a pizza buffet</span></div></a>
 <div class="two"><a class="c ord" href="https://motortownpizza.com/order"><div class="pic"><img src="img/mt-order.jpg" alt="A large pepperoni pizza in its box" width="1200" height="800" loading="lazy"></div><div class="tx"><h3>Order online</h3><p>Pizzas, sandwiches, salads and sides.</p><span class="go">Order from Motor Town</span></div></a>
 <a class="c alg" href="Motor-Town-Pizza-Nutrition-Guide.pdf"><div class="pic"><img src="img/mt-allergy.jpg" alt="Pages from the Motor Town Pizza nutrition and allergen guide" width="1200" height="800" loading="lazy"></div><div class="tx"><h3>Check allergens and nutrition</h3><p>See the allergens, ingredients and calories for what’s on our menu.</p><span class="go">Open the guide (PDF)</span></div></a>
-</div></div></section>
+</div>
+<div class="ask" id="ask"><div><h3>Ask us a question</h3><p>Hours, menu, allergens, catering or gift cards. Our automated assistant answers day and night.</p></div><div class="bt"><a class="t" href="sms:+16365567885">Text (636) 556-7885</a><a class="k" href="tel:+16365567885">Call (636) 556-7885</a></div></div>
+</div></section>
 <section class="mt menus" id="menus"><div class="in sec"><h2>See our menus</h2><div class="g">
 <a class="c ord" href="menus/Motor-Town-Pizza-Menu.pdf"><div class="pic"><img src="img/motor-town-pizza-menu.jpg" alt="First page of the store menu" width="1210" height="935" loading="lazy"></div><div class="tx"><h3>Store menu</h3><p>Pizzas, sandwiches, salads, pasta, sides and desserts.</p><span class="go">Open the menu (PDF)</span></div></a>
 <a class="c " href="menus/Motor-Town-Pizza-Kids-Menu.pdf"><div class="pic"><img src="img/motor-town-pizza-kids-menu.jpg" alt="First page of the kids menu" width="935" height="1210" loading="lazy"></div><div class="tx"><h3>Kids menu</h3><p>Five kids meals for ages 12 and under.</p><span class="go">Open the menu (PDF)</span></div></a>
