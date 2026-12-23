@@ -86,7 +86,7 @@ h1,h2,h3{margin:0;font-weight:850;font-stretch:112%;line-height:1.05;letter-spac
   <main class="wrap" id="body"></main>
 </div>
 <script>
-const ENC={"iter": 1000000, "salt": "/SStEP3Ho9lOJzbziue2QA==", "k": [{"iv": "vWZZOdLxK7r3xGsH", "ct": "BGzgeaxcnuHYGi4nKqv1kJkP3z/mUGlwcDUSoSKO92S4aCHWaQ=="}, {"iv": "hhIij2gneO6dwK6W", "ct": "CtDzdfSkYbLqPZ1zORs596BwZwoRan3b53h94lUk4LFOO//gMAKyDI1M5bw4C7SpqdDenooKmEsOreC81TKlZ1HWTNt6kyzhjw=="}, {"iv": "wM3ypG27XNafYxaU", "ct": "CMdkCNk3osBTPvyhtJzMHoLxMfSo0GHoWGylJnq2u8kIwZQhb0hUlgOEGMqfnF3GfxPudNx5bixKih8OFmM21G1Ojg0JHCGKqN6UUQ=="}]};
+const ENC={"iter": 1000000, "salt": "s5HYGFNQ/N8puomDIa6ojQ==", "k": [{"iv": "+egV5bPxIPS+aYe0", "ct": "JW+vkj63OIA8CHQk3maICTT1ANurHEmZpe77NtYcnMmU2j0Dgw=="}, {"iv": "tSRSil8oRYaENGej", "ct": "qt/eWoYwXAzMrnbc54E3qSiwcviFE4wDAzF/44BCrMcZeVWMF175Ur7yJI2hUKuHvUzhALJihFOL1CBUWWKj9bh+UaHLd1tNoQ=="}, {"iv": "KmZPL1scXVgWFwUY", "ct": "i/PJi8WsuNikBKXUeYyaJzX6A+4S/cOlmzmIdju3/FGdK03BMCFl2kNWENS2zatS/e00YjFt88doehtvucCMRocldQTAOFNjRh0yDQ=="}]};
 const $=i=>document.getElementById(i);
 const wrapS=s=>({get(k){try{return s().getItem(k)}catch(e){return null}},set(k,v){try{s().setItem(k,v)}catch(e){}},del(k){try{s().removeItem(k)}catch(e){}}});
 const ls=wrapS(()=>localStorage),ss=wrapS(()=>sessionStorage);
@@ -109,6 +109,7 @@ leaf:'<path d="M12 52C8 26 24 12 54 10c0 30-14 44-36 38M12 54c6-16 16-24 28-30"/
 calc:'<path d="M14 8h36v48H14zM22 16h20v9H22zM23 35h2M31 35h2M39 35h2M23 45h2M31 45h2M39 45h2"/>',
 pack:'<path d="M12 20h40l-4 36H16zM9 11h46v9H9zM22 32h20v12H22z"/>',
 plan:'<path d="M8 10h48v44H8zM8 32h20M36 32h20M32 10v14M32 40v14"/>',
+wrench:'<path d="M40 10a14 14 0 0 0-13 19L9 47a6 6 0 0 0 8 8l18-18a14 14 0 0 0 19-15l-8 8-9-2-2-9 8-8a14 14 0 0 0-3-1z"/>',
 team:'<path d="M24 20a8 8 0 1 0 .1 0M8 54c0-11 7-17 16-17s16 6 16 17M43 16a7 7 0 1 1-2 14M46 38c6 1 10 7 10 16"/>'};
 const B="",BR="mt",MODE="team";
 const L=(en,es)=>({en,es});
@@ -119,7 +120,8 @@ rk:[["big","blue","sun",L("Opening checklist","Lista de apertura"),L("Do it befo
  ["w6","lime","box",L("Inventory","Inventario"),L("Count, order, check in deliveries","Cuenta, pide y recibe entregas"),"revel-inventory/"],
  ["w6","pink","book",L("Recipes","Recetas"),L("Scale any batch, step by step","Ajusta cualquier cantidad, paso a paso"),"revel-recipes/"],
  ["w6","org","pack",L("Meal prep guide","Guía de meal prep"),L("What goes in each size, how to pack it and where the label goes","Qué lleva cada tamaño, cómo empacarlo y dónde va la etiqueta"),"revel-recipes/meal-prep/"],
- ["w6","gold","plan",L("Floor plans and stations","Planos y estaciones"),L("Where everything goes on each line","Dónde va cada cosa en cada línea"),"team/stations/"]],
+ ["w6","gold","plan",L("Floor plans and stations","Planos y estaciones"),L("Where everything goes on each line","Dónde va cada cosa en cada línea"),"team/stations/"],
+ ["w6 w12","blue","wrench",L("Maintenance","Mantenimiento"),L("Report something broken, log the quarterly cleaning","Reporta algo descompuesto, registra la limpieza trimestral"),"team/maintenance/"]],
 mt:[["big","gold","sun",L("Opening checklist","Lista de apertura"),L("Do it before the doors open","Hazla antes de abrir"),"https://recipes.motortownpizza.com/checklists/?list=open&s=motortown"],
  ["big","dark","moon",L("Closing checklist","Lista de cierre"),L("Finish it before you clock out","Termínala antes de marcar salida"),"https://recipes.motortownpizza.com/checklists/?list=close&s=motortown"],
  ["w6","red","box",L("Inventory","Inventario"),L("Count, order, check in deliveries","Cuenta, pide y recibe entregas"),"https://inventory.motortownpizza.com/"],
@@ -127,7 +129,8 @@ mt:[["big","gold","sun",L("Opening checklist","Lista de apertura"),L("Do it befo
  ["w6","gold","plate",L("Plating guide","Guía de emplatado"),L("What goes on it, how many, and which box or pan","Qué lleva, cuánto y en qué caja o bandeja"),"https://recipes.motortownpizza.com/plating/"],
  ["w6","red","plan",L("Floor plan and stations","Plano y estaciones"),L("Where everything goes at each station","Dónde va cada cosa en cada estación"),"stations/"],
  ["w6","red","can",L("Drink count","Conteo de bebidas"),L("Every Tuesday, in English","Cada martes, en inglés"),"https://drinks.motortownpizza.com/"],
- ["w6","cream","truck",L("Receive drinks","Recibir bebidas"),L("Check in a drink delivery","Registra una entrega de bebidas"),"https://drinks.motortownpizza.com/#receive"]]};
+ ["w6","cream","truck",L("Receive drinks","Recibir bebidas"),L("Check in a drink delivery","Registra una entrega de bebidas"),"https://drinks.motortownpizza.com/#receive"],
+ ["w6 w12","gold","wrench",L("Maintenance","Mantenimiento"),L("Report something broken, log the quarterly cleaning","Reporta algo descompuesto, registra la limpieza trimestral"),"maintenance/"]]};
 const DARKBG=["pink","red","dark"];
 
 /* The tools live on the same site, so the PIN saved here signs them in too. */
